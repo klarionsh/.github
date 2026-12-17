@@ -20,8 +20,10 @@
 | PHP / Laravel | `klarion/guard-laravel` | [`klarion-guard-laravel`](https://github.com/klarionsh/klarion-guard-laravel) | `composer require klarion/guard-laravel` |
 | Rust / Axum | `klarion-axum` | [`klarion-axum`](https://github.com/klarionsh/klarion-axum) | `cargo add klarion-axum` |
 
-### Tooling & Specs
+### Web Servers, Proxies & Tooling
 
+- [`klarion-nginx`](https://github.com/klarionsh/klarion-nginx): native NGINX `njs` and OpenResty Lua integrations
+- [`klarion-proxy`](https://github.com/klarionsh/klarion-proxy): Go reverse-proxy and `auth_request` sidecar for Apache 2.4 and stock NGINX (`go install github.com/klarionsh/klarion-proxy@v1.0.0`)
 - [`klarion-verify`](https://github.com/klarionsh/klarion-verify): offline Ed25519 decision receipt verifier CLI and library
 - [`klarion-mcp`](https://github.com/klarionsh/klarion-mcp): MCP stdio bridge and coding-agent skill (`SKILL.md`)
 - [`klarion-examples`](https://github.com/klarionsh/klarion-examples): starter templates for Next.js, Cloudflare Workers, Express, FastAPI, Go, Laravel, Axum and NGINX/Caddy
