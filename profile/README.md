@@ -22,10 +22,11 @@ All five official SDKs are MIT-licensed thin signed forwarders with 100% parity 
 | **PHP / Laravel** | `klarion/guard-laravel` | [`klarionsh/klarion-guard-laravel`](https://github.com/klarionsh/klarion-guard-laravel) | `composer require klarion/guard-laravel` |
 | **Rust (Axum 0.8)** | `klarion-axum` | [`klarionsh/klarion-axum`](https://github.com/klarionsh/klarion-axum) | `cargo add klarion-axum` |
 
-### Developer Ecosystem
+### Developer & Security Ecosystem
 
 | Project | Repository | Purpose |
 | :--- | :--- | :--- |
+| **Offline Receipt Verifier** | [`klarionsh/klarion-verify`](https://github.com/klarionsh/klarion-verify) | Zero-dependency offline Ed25519 decision receipt verifier CLI & library (`@klarion/verify`) |
 | **MCP Bridge & Agent Skill** | [`klarionsh/klarion-mcp`](https://github.com/klarionsh/klarion-mcp) | Stdio MCP bridge (`@klarion/mcp`) + `SKILL.md` for Claude Code, Cursor, Codex and Antigravity |
 | **Starter Templates** | [`klarionsh/klarion-examples`](https://github.com/klarionsh/klarion-examples) | Copy-paste setups for Next.js, Cloudflare Workers, Express, FastAPI, Go, Laravel, Axum and NGINX/Caddy |
 | **Wire Protocol & Vectors** | [`klarionsh/klarion-protocol`](https://github.com/klarionsh/klarion-protocol) | Signed v1 wire spec, OpenAPI 3.1 schema and deterministic HMAC/JA4H conformance vectors |
