@@ -1,36 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#141619"/>
-      <stop offset="100%" stop-color="#0b0c0e"/>
-    </linearGradient>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#topGlow)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="19" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
-
-  <!-- Subtle architectural grid accents -->
-  <line x1="0" y1="248" x2="1200" y2="248" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
-
-  <!-- Geometric K icon badge -->
-  <rect x="88" y="86" width="112" height="112" rx="24" fill="#181a1e" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
-  <g transform="translate(115, 113) scale(1.85)">
-    <path d="M2 3h6v26H2zm9 12L23 3h8L18 16l13 13h-8L11 17z" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" fill="none">
+  <!-- Transparent-background lockup for Dark Mode (pure white) -->
+  <g transform="translate(8, 20) scale(0.235)">
+    <path d="M76 84 H148 V284 L76 356 Z" fill="#ffffff"/>
+    <path d="M148 320 V428 H76 V392 Z" fill="#ffffff"/>
+    <path d="M348 84 H436 L220 300 L176 256 Z" fill="#ffffff"/>
+    <path d="M282 274 L436 428 H348 L238 318 Z" fill="#ffffff"/>
   </g>
-
-  <!-- Boxed KLARION GUARD lockup -->
-  <rect x="236" y="96" width="186" height="44" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.88" stroke-width="2.2"/>
-  <text x="329" y="126" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="4.5">KLARION</text>
-  <text x="444" y="126" fill="#ffffff" fill-opacity="0.72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="5">GUARD</text>
-
-  <!-- Tagline -->
-  <text x="238" y="176" fill="#ffffff" fill-opacity="0.82" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Anti-AI-Agent API defense, polymorphic honeypots and cryptographic telemetry.</text>
-
-  <!-- Subtle footer strip -->
-  <text x="88" y="279" fill="#ffffff" fill-opacity="0.48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1">https://klarion.sh</text>
-  <text x="1112" y="279" text-anchor="end" fill="#ffffff" fill-opacity="0.48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1">JS · PYTHON · GO · PHP · RUST</text>
+  <rect x="148" y="42" width="164" height="38" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.88" stroke-width="2"/>
+  <text x="230" y="68" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4">KLARION</text>
+  <text x="330" y="68" fill="#ffffff" fill-opacity="0.72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="4.5">GUARD</text>
+  <text x="150" y="112" fill="#ffffff" fill-opacity="0.64" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Anti-AI-Agent API defense, polymorphic honeypots and cryptographic telemetry.</text>
 </svg>
