@@ -24,6 +24,7 @@
 
 - [`klarion-nginx`](https://github.com/klarionsh/klarion-nginx): native NGINX `njs` and OpenResty Lua integrations
 - [`klarion-proxy`](https://github.com/klarionsh/klarion-proxy): Go reverse-proxy and `auth_request` sidecar for Apache 2.4, NGINX, Docker (`ghcr.io`) and Kubernetes (`.deb`/`.rpm`) (`go install github.com/klarionsh/klarion-proxy@v1.0.1`)
+- [`cargo-ward`](https://github.com/klarionsh/cargo-ward): deterministic static taint, dominator-tree auth and panic-safety verifier for Rust workspaces (`cargo install cargo-ward`)
 - [`klarion-verify`](https://github.com/klarionsh/klarion-verify): offline Ed25519 decision receipt verifier CLI and library
 - [`klarion-mcp`](https://github.com/klarionsh/klarion-mcp): MCP stdio bridge and coding-agent skill (`SKILL.md`)
 - [`klarion-examples`](https://github.com/klarionsh/klarion-examples): starter templates for Next.js, Cloudflare Workers, Express, FastAPI, Go, Laravel, Axum and NGINX/Caddy
